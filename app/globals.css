@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 216 28% 5%;
+  --foreground: 40 24% 92%;
+  --card: 214 24% 8%;
+  --card-foreground: 40 24% 92%;
+  --popover: 214 24% 8%;
+  --popover-foreground: 40 24% 92%;
+  --primary: 16 100% 56%;
+  --primary-foreground: 20 40% 8%;
+  --secondary: 214 18% 13%;
+  --secondary-foreground: 40 20% 90%;
+  --muted: 214 18% 13%;
+  --muted-foreground: 215 9% 58%;
+  --accent: 30 100% 58%;
+  --accent-foreground: 20 40% 8%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 215 18% 18%;
+  --input: 215 18% 18%;
+  --ring: 16 100% 56%;
+  --radius: 0.5rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 50% -20%, rgba(255, 90, 31, 0.22), transparent 34rem),
+    linear-gradient(180deg, #07090d 0%, #0b0f14 42%, #080a0e 100%);
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+button,
+input,
+textarea,
+select,
+a {
+  font: inherit;
+  touch-action: manipulation;
+}
+
+::selection {
+  background: rgba(255, 90, 31, 0.35);
+}
+
+.safe-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.safe-top {
+  padding-top: max(1rem, env(safe-area-inset-top));
+}
+
+.tap-target {
+  min-height: 48px;
+}
+
+@keyframes vizgrind-progress {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(210%);
+  }
+}
