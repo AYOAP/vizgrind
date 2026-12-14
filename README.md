@@ -6,6 +6,8 @@
 
 ![VizGrind — mobile workout cockpit](public/concepts/vizgrind-mobile-concept.png)
 
+[Project walkthrough · How I turned my journal into a daily checklist and fit workouts into the time I have](https://austinparkerstevens.com/projects/vizgrind)
+
 ## What This MVP Does
 
 - Phone-first workout cockpit with big one-handed set logging.
